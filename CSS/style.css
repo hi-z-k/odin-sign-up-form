@@ -6,3 +6,49 @@
     font-style: normal;
 
 }
+:root{
+    --logo: url('/Assets/Img/logo.png');
+    --logo-height:12vh;
+    --logo-top-position:23vh;
+    --logo-bar-padding:2em 0;
+    --logo-bar-background:#000000d7;
+    --background-img: url('/Assets/Img/background.jpg');
+}
+html,body,body *{
+    /* border: 1px solid red; */
+    padding: 0;
+    margin: 0;
+}
+.sign-up-page{
+    display: flex;
+    height: 100vh;
+    width: auto;
+}
+.logo-section{
+    flex: 1;
+    background-image: var(--background-img);
+    background-size: cover;
+    background-position: center;
+}
+.form-section{
+    flex: 2;
+}
+.logo-bar{
+    height: var(--logo-height);
+    position: sticky;
+    top: var(--logo-top-position);
+    padding: var(--logo-bar-padding);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--logo-bar-background);
+}
+
+.logo-img{
+    height: var(--logo-height);
+    background-image: var(--logo);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 16/9;
+}
