@@ -1,54 +1,114 @@
 @font-face {
-    font-family: 'norsebold';
-    src: url('/Assets/fonts/norse-bold-webfont.woff2') format('woff2'),
-         url('/Assets/fonts/norse-bold-webfont.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
+  font-family: "norsebold";
+  src: url("/Assets/fonts/norse-bold-webfont.woff2") format("woff2"),
+    url("/Assets/fonts/norse-bold-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+:root {
+  --logo: url("/Assets/Img/logo.png");
+  --logo-bar-height: 12vh;
+  --logo-top-position: 23vh;
+  --logo-bar-padding: 1em 0;
+  --logo-bar-background: #000000d7;
+  --background-img: url("/Assets/Img/background.jpg");
 
+  --form-section-gap: 2em;
+  --form-section-padding: 0 3em 0 2em;
+  --sign-up-form-gap: 1em;
+  --form-part-gap: 10em;
+  --fieldset-all-gap: 1em;
+  --form-input-height: 2.1em;
+  --input-gap: 0.3em;
+  --font-label-size: small;
 }
-:root{
-    --logo: url('/Assets/Img/logo.png');
-    --logo-height:12vh;
-    --logo-top-position:23vh;
-    --logo-bar-padding:2em 0;
-    --logo-bar-background:#000000d7;
-    --background-img: url('/Assets/Img/background.jpg');
+html,
+body,
+body * {
+  /* border: 1px solid red; */
+  padding: 0;
+  margin: 0;
 }
-html,body,body *{
-    /* border: 1px solid red; */
-    padding: 0;
-    margin: 0;
+body {
+  font-family: sans-serif;
 }
-.sign-up-page{
-    display: flex;
-    height: 100vh;
-    width: auto;
+form,
+form *,
+button,
+input,
+label {
+  color: inherit;
+  box-sizing: border-box;
+  font: inherit;
 }
-.logo-section{
-    flex: 1;
-    background-image: var(--background-img);
-    background-size: cover;
-    background-position: center;
+.sign-up-page {
+  display: flex;
+  height: 100vh;
+  width: auto;
 }
-.form-section{
-    flex: 2;
+.odin-text{
+    font-family: "norsebold", sans-serif;
+    color: white;
+    font-size: 4em;
 }
-.logo-bar{
-    height: var(--logo-height);
-    position: sticky;
-    top: var(--logo-top-position);
-    padding: var(--logo-bar-padding);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: var(--logo-bar-background);
+.logo-section {
+  flex: 1.2;
+  background-image: var(--background-img);
+  background-size: cover;
+  background-position: center;
+}
+.form-section {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--form-section-gap);
+  padding: var(--form-section-padding);
+}
+.logo-bar {
+  height: var(--logo-bar-height);
+  position: sticky;
+  top: var(--logo-top-position);
+  padding: var(--logo-bar-padding);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--logo-bar-background);
 }
 
-.logo-img{
-    height: var(--logo-height);
-    background-image: var(--logo);
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-    aspect-ratio: 16/9;
+.logo-img {
+  height: var(--logo-bar-height);
+  background-image: var(--logo);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 4/4;
+}
+
+.form-part {
+  display: flex;
+  justify-content: flex-start;
+  gap: var(--form-part-gap);
+  border: none;
+}
+.form-label {
+  font-size: var(--font-label-size);
+}
+.form-input {
+  height: var(--form-input-height);
+}
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--input-gap);
+}
+.fieldset-all {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fieldset-all-gap);
+}
+.sign-up-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sign-up-form-gap);
 }

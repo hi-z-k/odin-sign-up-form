@@ -1,19 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sign Up Form</title>
-    <link rel="stylesheet" href="CSS/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
     <section class="sign-up-page">
-        <section class="logo-section">
-            <div class="logo-bar">
-                <div class="logo-img"></div>
-            </div>
-        </section>
-        <section class="form-section"></section>
+      <section class="logo-section">
+        <div class="logo-bar">
+          <div class="logo-img"></div>
+          <div class="odin-text">ODIN</div>
+        </div>
+      </section>
+      <section class="form-section">
+        <div class="description">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum
+          ut laudantium, soluta officiis labore voluptatem repudiandae ad!
+          Magni, ratione magnam rerum facilis officia consequatur, voluptatem
+          numquam nostrum modi nesciunt dolorem.
+        </div>
+        <form action="" class="sign-up-form">
+            <h1 class="form-title">Basic Information</h1>
+          <div class="fieldset-all">
+            <fieldset class="name-form-section form-part">
+              <div class="input">
+                <label for="first-name" class="form-label">FIRST NAME</label>
+                <input
+                  type="text"
+                  class="form-input first-name"
+                  name="firstName"
+                  id="first-name"
+                  placeholder="First Name"
+                  required
+                />
+              </div>
+              <div class="input">
+                <label for="last-name" class="form-label">LAST NAME</label>
+                <input
+                  type="text"
+                  class="form-input last-name"
+                  name="lastName"
+                  id="last-name"
+                  placeholder="Last Name"
+                  required
+                />
+              </div>
+            </fieldset>
+            <fieldset class="communication-form-section form-part">
+              <div class="input">
+                <label for="email-address" class="form-label">EMAIL</label>
+                <input
+                  type="email"
+                  class="form-input email-address"
+                  name="email"
+                  id="email-address"
+                  placeholder="name@company.com"
+                  required
+                />
+              </div>
+              <div class="input">
+                <label for="phone-num" class="form-label">PHONE NUMBER</label>
+                <input
+                  type="tel"
+                  class="form-input phone-num"
+                  name="phoneNum"
+                  id="phone-num"
+                  pattern="^\+251[-\s]?\d{3}[-\s]?\d{3}[-\s]?\d{3}$"
+                  placeholder="+251-912-345-678"
+                  required
+                />
+              </div>
+            </fieldset>
+            <fieldset class="password-form-section form-part">
+              <div class="input">
+                <label for="password" class="form-label">PASSWORD</label>
+                <input
+                  type="text"
+                  class="form-input password"
+                  name="password"
+                  id="password"
+                  placeholder="password"
+                  required
+                />
+              </div>
+              <div class="input">
+                <label for="confirm-password" class="form-label"
+                  >CONFIRM PASSWORD</label
+                >
+                <input
+                  type="text"
+                  class="form-input last-name"
+                  name="confirmPassword"
+                  id="confirm-password"
+                  placeholder="password"
+                  required
+                />
+              </div>
+            </fieldset>
+          </div>
+          <div class="submit">
+            <button class="create-acc-btn" type="submit">Create Account</button>
+            <p class="login-text">
+              Already have an account?
+              <a class="log-in-link" href="#">Log in</a>
+            </p>
+          </div>
+        </form>
+      </section>
     </section>
-</body>
+  </body>
 </html>
