@@ -16,95 +16,96 @@
       </section>
       <section class="form-section">
         <div class="description">
-          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum
-          ut laudantium, soluta officiis labore voluptatem repudiandae ad!
-          Magni, ratione magnam rerum facilis officia consequatur, voluptatem
-          numquam nostrum modi nesciunt dolorem.
+          Create your account on <a class="page-link" href="/">hi-z-k.dev</a> to get started. Fill out your basic information, including your name, email, phone number, and password.
         </div>
-        <form action="" class="sign-up-form">
+        <form class="sign-up">
+          <div class="sign-up-form">
             <h1 class="form-title">Basic Information</h1>
-          <div class="fieldset-all">
-            <fieldset class="name-form-section form-part">
-              <div class="input">
-                <label for="first-name" class="form-label">FIRST NAME</label>
-                <input
-                  type="text"
-                  class="form-input first-name"
-                  name="firstName"
-                  id="first-name"
-                  placeholder="First Name"
-                  required
-                />
-              </div>
-              <div class="input">
-                <label for="last-name" class="form-label">LAST NAME</label>
-                <input
-                  type="text"
-                  class="form-input last-name"
-                  name="lastName"
-                  id="last-name"
-                  placeholder="Last Name"
-                  required
-                />
-              </div>
-            </fieldset>
-            <fieldset class="communication-form-section form-part">
-              <div class="input">
-                <label for="email-address" class="form-label">EMAIL</label>
-                <input
-                  type="email"
-                  class="form-input email-address"
-                  name="email"
-                  id="email-address"
-                  placeholder="name@company.com"
-                  required
-                />
-              </div>
-              <div class="input">
-                <label for="phone-num" class="form-label">PHONE NUMBER</label>
-                <input
-                  type="tel"
-                  class="form-input phone-num"
-                  name="phoneNum"
-                  id="phone-num"
-                  pattern="^\+251[-\s]?\d{3}[-\s]?\d{3}[-\s]?\d{3}$"
-                  placeholder="+251-912-345-678"
-                  required
-                />
-              </div>
-            </fieldset>
-            <fieldset class="password-form-section form-part">
-              <div class="input">
-                <label for="password" class="form-label">PASSWORD</label>
-                <input
-                  type="text"
-                  class="form-input password"
-                  name="password"
-                  id="password"
-                  placeholder="password"
-                  required
-                />
-              </div>
-              <div class="input">
-                <label for="confirm-password" class="form-label"
-                  >CONFIRM PASSWORD</label
-                >
-                <input
-                  type="text"
-                  class="form-input last-name"
-                  name="confirmPassword"
-                  id="confirm-password"
-                  placeholder="password"
-                  required
-                />
-              </div>
-            </fieldset>
+            <div class="fieldset-all">
+              <fieldset class="name-form-section form-part">
+                <div class="input">
+                  <label for="first-name" class="form-label">FIRST NAME*</label>
+                  <input
+                    type="text"
+                    class="form-input first-name"
+                    name="firstName"
+                    id="first-name"
+                    placeholder="first name"
+                    required
+                  />
+                </div>
+                <div class="input">
+                  <label for="last-name" class="form-label">LAST NAME</label>
+                  <input
+                    type="text"
+                    class="form-input last-name"
+                    name="lastName"
+                    id="last-name"
+                    placeholder="last name"
+                    required
+                  />
+                </div>
+              </fieldset>
+              <fieldset class="communication-form-section form-part">
+                <div class="input">
+                  <label for="email-address" class="form-label">EMAIL</label>
+                  <input
+                    type="email"
+                    class="form-input email-address"
+                    name="email"
+                    id="email-address"
+                    placeholder="name@company.com"
+                    required
+                  />
+                </div>
+                <div class="input">
+                  <label for="phone-num" class="form-label">PHONE NUMBER</label>
+                  <input
+                    type="tel"
+                    class="form-input phone-num"
+                    name="phoneNum"
+                    id="phone-num"
+                    pattern="^\+251-\d{3}-\d{3}-\d{3}$"
+                    placeholder="+251-912-345-678"
+                    required
+                  />
+                </div>
+              </fieldset>
+              <fieldset class="password-form-section form-part">
+                <div class="input">
+                  <label for="password" class="form-label">PASSWORD</label>
+                  <input
+                    type="password"
+                    class="form-input password"
+                    name="password"
+                    id="password"
+                    minlength="8"
+                    placeholder="password"
+                    required
+                  />
+                </div>
+                <div class="input">
+                  <label for="confirm-password" class="form-label"
+                    >CONFIRM PASSWORD</label
+                  >
+                  <input
+                    type="password"
+                    class="form-input last-name"
+                    name="confirmPassword"
+                    minlength="8"
+                    id="confirm-password"
+                    placeholder="password"
+                    required
+                  />
+                </div>
+              </fieldset>
+            </div>
           </div>
           <div class="submit">
             <button class="create-acc-btn" type="submit">Create Account</button>
             <p class="login-text">
               Already have an account?
-              <a class="log-in-link" href="#">Log in</a>
+              <a class="page-link" href="#">Log in</a>
             </p>
           </div>
         </form>

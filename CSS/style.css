@@ -6,21 +6,32 @@
   font-style: normal;
 }
 :root {
+  --main-color: #397b00;
+  --main-highlight:#62d30062;
+  --accent-color: #e5e7eb;
   --logo: url("/Assets/Img/logo.png");
   --logo-bar-height: 12vh;
-  --logo-top-position: 23vh;
+  --logo-top-position: 17vh;
   --logo-bar-padding: 1em 0;
-  --logo-bar-background: #000000d7;
+  --logo-bar-background: var(--main-highlight);
   --background-img: url("/Assets/Img/background.jpg");
 
-  --form-section-gap: 2em;
-  --form-section-padding: 0 3em 0 2em;
+  --form-section-gap: 0em;
+  --sign-up-form-padding: 2em 3em;
   --sign-up-form-gap: 1em;
-  --form-part-gap: 10em;
-  --fieldset-all-gap: 1em;
+  --sign-up-form-background: var(--main-highlight);
+  --form-part-gap: 2.5em;
+  --form-title-font-size: 1.8em;
+  --fieldset-all-gap: 2em;
   --form-input-height: 2.1em;
+  --form-input-padding: 1em 0.5em;
+  --input-border:0.05em solid #E5E7EB;
   --input-gap: 0.3em;
   --font-label-size: small;
+  --input-border-radius:0.3em;
+  --button-padding: 0.8em 2.7em;
+  --button-margin: 0 0 1em;
+  --button-radius: 0.4em;
 }
 html,
 body,
@@ -46,10 +57,11 @@ label {
   height: 100vh;
   width: auto;
 }
-.odin-text{
-    font-family: "norsebold", sans-serif;
-    color: white;
-    font-size: 4em;
+
+.odin-text {
+  font-family: "norsebold", sans-serif;
+  color: white;
+  font-size: 4em;
 }
 .logo-section {
   flex: 1.2;
@@ -63,7 +75,6 @@ label {
   flex-direction: column;
   justify-content: center;
   gap: var(--form-section-gap);
-  padding: var(--form-section-padding);
 }
 .logo-bar {
   height: var(--logo-bar-height);
@@ -89,6 +100,7 @@ label {
   display: flex;
   justify-content: flex-start;
   gap: var(--form-part-gap);
+  flex-wrap: wrap;
   border: none;
 }
 .form-label {
@@ -96,6 +108,9 @@ label {
 }
 .form-input {
   height: var(--form-input-height);
+  padding: var(--form-input-padding);
+  border: var(--input-border);
+  border-radius: var(--input-border-radius);
 }
 .input {
   display: flex;
@@ -111,4 +126,43 @@ label {
   display: flex;
   flex-direction: column;
   gap: var(--sign-up-form-gap);
+  padding: var(--sign-up-form-padding);
+  background-color: var(--sign-up-form-background);
+}
+.description {
+  padding: var(--sign-up-form-padding);
+}
+.create-acc-btn {
+  padding: var(--button-padding);
+  margin: var(--button-margin);
+  border-radius: var(--button-radius);
+  background-color: var(--main-color);
+  color: var(--accent-color);
+  border: none;
+}
+.submit {
+  padding: var(--sign-up-form-padding);
+}
+.form-title {
+  font-size: var(--form-title-font-size);
+  font-weight: bold;
+}
+.page-link:link{
+    color: var(--main-color);
+}
+.page-link:visited{
+    color:var(--main-highlight)
+}
+.description{
+    font-size: large;
+}
+input:user-invalid{
+  border-color: red;
+}
+input:focus{
+  border-color: rgb(0, 0, 255);
+  box-shadow: inset 0 0 12px rgba(0, 197, 211, 0.2);
+}
+input:user-valid{
+  background-color: white;
 }
